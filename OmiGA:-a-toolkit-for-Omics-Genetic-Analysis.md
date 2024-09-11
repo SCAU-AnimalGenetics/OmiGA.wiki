@@ -1,30 +1,3 @@
-# **OmiGA: a toolkit for <u>Omi</u>cs <u>G</u>enetic <u>A</u>nalysis**
-
-📖 **OmiGA v0.4.0-beta1 User Manual**
-
-🗓 **Date of Modification:** 15th August, 2024
-
-> [!CAUTION]
->
-> ⚠️ **Confidentiality Notice:** 
->
-> ​	‼️ This document and software is unpublished and confidential. Please do not distribute or forward this document to anyone outside of FarmGTEx without explicit permission; 
->
-> ​	‼️ **OmiGA has primarily been tested on Linux systems,** and it has not yet been tested on other platforms such as Windows and Mac.
->
-> 🌿Major updates (OmiGA v0.4.0-beta1):
->
-> 1. improved the efficiency of the computing architecture, reducing memory usage by about 30% and improving computational efficiency by more than 30%.
-> 2. fixed a major bug in the conditionally independent QTL mapping analysis.
-> 3. solved the problem of insufficient precision of P-values (in versions before v0.2.8, too small P-values were displayed as 0). 
-> 4. fixed a case where the heritability estimate would error out if it did not converge, and added information about convergence in the result output.
-
-
-
-## **0. Table of contents**
-
-[toc]
-
 ## **1. Introduction**
 
 ### 1.1 Overview of OmiGA
