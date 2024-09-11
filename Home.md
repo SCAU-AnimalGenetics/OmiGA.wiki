@@ -83,7 +83,7 @@ omiga --genotype ${global_path}/example
 
 `--phenotype`, `--pheno`  *file*
 
-Phenotypes in BED format (`.bed`,` .bed.gz`) or  plink phenotype format ( there must be a header row with first two entries 'FID' and "IID' or with a entry  "IID' ). If the `--pheno` parameter is used with a `format1` file, the default value for `--pheno-format` should be set to `bed` and there is no need to provide the `--pheno-annot` parameter. However, if the `--pheno` argument is used with a `format2` or `format3` file, the `--pheno-format` option must be changed to `plink` and the `--pheno-annot` argument must be provided (except for `gwas` mode). The delimiters used in the file can be either tabs (`\t`) or ==spaces==.
+Phenotypes in BED format (`.bed`,` .bed.gz`) or  plink phenotype format ( there must be a header row with first two entries 'FID' and "IID' or with a entry  "IID' ). If the `--pheno` parameter is used with a `format1` file, the default value for `--pheno-format` should be set to `bed` and there is no need to provide the `--pheno-annot` parameter. However, if the `--pheno` argument is used with a `format2` or `format3` file, the `--pheno-format` option must be changed to `plink` and the `--pheno-annot` argument must be provided (except for `gwas` mode). The delimiters used in the file can be either tabs (`\t`) or spaces.
 
 > **format1:**  BED format (`.bed`, ` .bed.gz`) 
 >
