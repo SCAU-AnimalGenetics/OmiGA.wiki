@@ -268,7 +268,7 @@ omiga --mode cis --genotype ${geno} --phenotype ${expr} --prefix ${prefix} --cov
 
 `--pheno-group` *file*
 
-The parameter is only used for the `cis` or  `cis_interaction` run modes. Phenotype groups are represented in a header-less TSV file with two columns: phenotype_id and group_id. The delimiters used in the file can be either tabs (`\t`) or ==spaces==.
+The parameter is only used for the `cis` or  `cis_interaction` run modes. Phenotype groups are represented in a header-less TSV file with two columns: phenotype_id and group_id. The delimiters used in the file can be either tabs (`\t`) or spaces.
 
 ```wiki
 1:18696:22046:ENSSSCG00000037372 ENSSSCG00000037372
