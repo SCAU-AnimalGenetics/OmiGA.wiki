@@ -55,7 +55,7 @@ omiga --init
 
 ### 2.2 quick starting
 
-> **Example:**
+> Example:
 
 ```shell
 # Coming soon.
@@ -118,7 +118,7 @@ SAME2    2.555               2.670                ...
 ...
 ```
 
-> **Examples: **
+> Examples: 
 
 ```shell
 omiga --mode cis --pheno ${format1} --pheno-format bed --geno ${geno} ...
