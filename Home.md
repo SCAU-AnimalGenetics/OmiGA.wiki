@@ -395,7 +395,7 @@ Statistical model for QTL mapping. **Options**: `a`, `a+A`,` d+A`, ` d+D`, `d+A+
 
 > [!TIP]
 >
-> ==**Attention:**== `d+A+D` are also optional, but we recommend using them with caution, `d+A+D` represents testing **dominant variants** using a mixed linear model and correcting for both additive and dominant background polygenic effects.
+> **Attention:** `d+A+D` are also optional, but we recommend using them with caution, `d+A+D` represents testing **dominant variants** using a mixed linear model and correcting for both additive and dominant background polygenic effects.
 
 `--fdr` *float*
 
@@ -490,7 +490,7 @@ Statistical model for QTL mapping. **Options**: `a`, `a+A`,` d+A`, ` d+D`, `d+A+
 
 > [!TIP]
 >
-> ==**Attention:**== `d+A+D` are also optional, but we recommend using them with caution, `d+A+D` represents testing **dominant variants** using a mixed linear model and correcting for both additive and dominant background polygenic effects.
+> **Attention:** `d+A+D` are also optional, but we recommend using them with caution, `d+A+D` represents testing **dominant variants** using a mixed linear model and correcting for both additive and dominant background polygenic effects.
 
 
 `--fdr` *float*
@@ -654,7 +654,7 @@ Statistical model for QTL mapping. **Options**: `a`, `a+A`,` d+A`, ` d+D`, `d+A+
 
 > [!TIP]
 >
-> ==**Attention:**== `d+A+D` are also optional, but we recommend using them with caution, `d+A+D` represents testing **dominant variants** using a mixed linear model and correcting for both additive and dominant background polygenic effects.
+> **Attention:** `d+A+D` are also optional, but we recommend using them with caution, `d+A+D` represents testing **dominant variants** using a mixed linear model and correcting for both additive and dominant background polygenic effects.
 
 
 `--preadj-covar`
@@ -706,7 +706,7 @@ Statistical model for QTL mapping. **Options**: `a`, `a+A`,` d+A`, ` d+D`, `d+A+
 
 > [!TIP]
 >
-> ==**Attention:**== `d+A+D` are also optional, but we recommend using them with caution, `d+A+D` represents testing **dominant variants** using a mixed linear model and correcting for both additive and dominant background polygenic effects.
+> **Attention:** `d+A+D` are also optional, but we recommend using them with caution, `d+A+D` represents testing **dominant variants** using a mixed linear model and correcting for both additive and dominant background polygenic effects.
 
 
 `--preadj-covar`
