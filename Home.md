@@ -11,7 +11,7 @@ Stay tuned for updates!
 
 #### 2.1.1 Configuration and running for OmiGA
 
-For a smooth and efficient installation process, we recommanded you downloading the [<font color=#d96602>Omiga software</font>](https://www.scidb.cn/en/s/2mAJFv) and saving it in your specified installation directory, known as `soft_path`. Additionally, please make sure to update `soft_path` and specify `xzOmiGAname`, which is the name of the Omiga vesrsion you are currently downloading.
+For a smooth and efficient installation process, we recommanded you downloading the [<font color=#d96602>OmiGA software</font>](https://www.scidb.cn/en/s/2mAJFv) and saving it in your specified installation directory, known as `soft_path`. Additionally, please make sure to update `soft_path` and specify `xzOmiGAname`, which is the name of the Omiga vesrsion you are currently downloading.
 
 ```shell
 # Configure
