@@ -1,3 +1,4 @@
+OmiGA: a toolkit for Omics Genetic Analysis
 ## **1. Introduction**
 
 ### 1.1 Overview of OmiGA
