@@ -139,10 +139,10 @@ Phenotype annotation file. BED format (`.bed`,` .bed.gz`)
 > The first four columns are chromosome,  the physical location of the TSS, the physical location of the TSS +1, the name of the molecular phenotype.
 
 ```wiki
-#Chr	 start	   end       gene_id
-1	     0	       1  	     ENSSSCG00000048769
+#Chr	     start	   end       gene_id
+1	     0	           1  	     ENSSSCG00000048769
 1	     22151	   22152     ENSSSCG00000037372
-1	     23781	   23782	 ENSSSCG00000027257
+1	     23781	   23782     ENSSSCG00000027257
 ...
 ```
 
@@ -161,7 +161,7 @@ Specify the directory in which the output files will be generated.
 Please provide a sample ID reference table with two columns. The first column should contain individual IDs matching the IIDs in the input PLINK binary files, and the second column should contain corresponding sample IDs for each tissue/organ matching the IIDs in the phenotype file. The table should have a header row, and tabs (`\t`) can be used as the delimiter. 
 
 ```wiki
-IIDs	heart_id	    liver_id    	Gluteus_medius_id1	...
+IIDs	   heart_id	    liver_id    Gluteus_medius_id1	...
 AQ7400	SAMEA111507627	SAMEA111507628	SAMEA111507629	...
 AO7401	SAMEA111507631	SAMEA111507632	SAMEA111507633	...
 AQ7402	SAMEA111507635	SAMEA111507636	SAMEA111507637	...
