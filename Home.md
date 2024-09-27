@@ -807,17 +807,12 @@ omiga --mode her_est --genotype ${geno} --phenotype ${expr} --prefix ${prefix} -
 
 ## **6. Contact Information**
 
-**For Software Development and Feature Requests:**
-
-- Jinyan Teng
-	- :e-mail:: kingyan312@live.cn
-- For discussions or queries related to software features and development, please contact Jinyan Teng directly.
-
-**For Software Usage Inquiries:**
+**For Software Development and Feature Requests and Usage Inquiries:**
 
 - Jinyan Teng
 	- :e-mail:: kingyan312@live.cn
 - Wenjing Zhang
 	- :e-mail:: chinjcheung@163.com
-- For assistance with software installation, configuration, and general usage, please contact either of the individuals listed above.
+
+- For discussions or queries related to software features and development, please contact either of the individuals listed above.
 
