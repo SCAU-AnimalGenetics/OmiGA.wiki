@@ -541,16 +541,22 @@ Interaction term(s): `tab-delimited file`, samples x term(s). Required for `cis_
 
 > **Input file format:**
 >
->  [ no header; the first column is IID, the 2-n column is interaction term  ]
+> [ the first row is header; the first column is IID, the 2-n column is interaction term  ]
 
 ```shell
-AQ7400  -0.34238
-AQ7401  -0.64669
-AQ7402  -0.23541
-AQ7612  0.651591
-AQ7613  0.679605
-AQ7614  0.657605
+sampleID    ie1      ie2
+AQ7400   -0.34238  -0.72368
+AQ7401   -0.64669  0.63422
+AQ7402   -0.23541  -0.34321
+AQ7612   0.651591  0.93642
+AQ7613   0.679605  0.14287
+AQ7614   0.657605  -0.34327
 ```
+
+`--interaction-name` *string*
+
+Specify the column name for `cis_interaction` analysis; if not provided, the  second column will be selected by default.
+
 
 `--cis-window` *int*
 
